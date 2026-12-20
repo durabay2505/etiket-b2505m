@@ -10,6 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Etiket">
 <meta name="theme-color" content="#0f5132">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
 <style>
 :root{--bg:#f4f5f2;--card:#fff;--tx:#17201b;--mu:#667069;--bd:#e3e6e1;--ac:#0f5132;--act:#fff;--rd:#b3261e;--rdb:#fceceb;--yl:#8a5a00;--ylb:#fdf3df;--gn:#0f6b3a;--gnb:#e7f4ec;--sh:0 1px 2px rgba(20,30,25,.05),0 6px 20px rgba(20,30,25,.05);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1311;--card:#171d1a;--tx:#e9eeea;--mu:#93a098;--bd:#262e29;--ac:#4cc58a;--act:#06180f;--rd:#ff9a92;--rdb:#331a19;--yl:#ffc870;--ylb:#33270f;--gn:#86e3ad;--gnb:#14291e;--sh:none}}
@@ -288,6 +291,7 @@ e.target.value=""};
 (function(){const i=$("intro");let seen=false;try{seen=localStorage.getItem("intro")==="1"}catch(e){}
 const close=()=>{i.hidden=true;try{localStorage.setItem("intro","1")}catch(e){}};
 if(!seen)i.hidden=false;$("i1").onclick=close;$("i2").onclick=close;$("how").onclick=()=>{i.hidden=false}})();
+if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
 </script>
 </body>
 </html>
