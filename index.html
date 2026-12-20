@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Etiket</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="claude:search" content="Market ürünlerinin içindekiler etiketinin fotoğrafını çekince alerjenleri, kişinin istemediği maddeleri ve çocuk, hamile, yaşlı, helal hassasiyeti için dikkat edilecek katkıları bulan Türkçe ve İngilizce, ücretsiz, reklamsız etiket tarayıcı (food label scanner). Kendi eklediğin maddeleri de arar.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Etiket">
+<meta name="theme-color" content="#0f5132">
+<style>
+:root{--bg:#f4f5f2;--card:#fff;--tx:#17201b;--mu:#667069;--bd:#e3e6e1;--ac:#0f5132;--act:#fff;--rd:#b3261e;--rdb:#fceceb;--yl:#8a5a00;--ylb:#fdf3df;--gn:#0f6b3a;--gnb:#e7f4ec;--sh:0 1px 2px rgba(20,30,25,.05),0 6px 20px rgba(20,30,25,.05);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1311;--card:#171d1a;--tx:#e9eeea;--mu:#93a098;--bd:#262e29;--ac:#4cc58a;--act:#06180f;--rd:#ff9a92;--rdb:#331a19;--yl:#ffc870;--ylb:#33270f;--gn:#86e3ad;--gnb:#14291e;--sh:none}}
+:root[data-theme="dark"]{--bg:#0f1311;--card:#171d1a;--tx:#e9eeea;--mu:#93a098;--bd:#262e29;--ac:#4cc58a;--act:#06180f;--rd:#ff9a92;--rdb:#331a19;--yl:#ffc870;--ylb:#33270f;--gn:#86e3ad;--gnb:#14291e;--sh:none}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:520px;margin:0 auto;padding:22px 16px 40px}
+header{margin:6px 2px 22px}
+.top{display:flex;justify-content:space-between;align-items:flex-start}
+.lang{display:flex;border:1px solid var(--bd);border-radius:10px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--mu);padding:6px 11px;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ac);color:var(--act)}
+h1{font-size:1.7rem;letter-spacing:-.03em;margin:0;font-weight:750}
+.sub{color:var(--mu);margin:4px 0 0;font-size:.95rem}
+section{background:var(--card);border:1px solid var(--bd);border-radius:22px;padding:18px;margin-bottom:14px;box-shadow:var(--sh)}
+h2{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);margin:0 0 12px;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--bd);background:transparent;color:var(--tx);border-radius:12px;padding:9px 14px;font:inherit;font-size:.93rem;cursor:pointer;transition:.15s}
+.chip[aria-pressed="true"]{background:var(--ac);border-color:var(--ac);color:var(--act);font-weight:600}
+.add{display:flex;gap:8px;margin-top:12px}
+.add input{flex:1;min-width:0;border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:12px;padding:10px 12px;font:inherit;font-size:.93rem}
+.add button{border:1px solid var(--bd);background:transparent;color:var(--tx);border-radius:12px;padding:0 16px;font:inherit;font-weight:600;cursor:pointer}
+.who{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.who .chip{padding:12px 6px;text-align:center}
+.scan{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;background:var(--ac);color:var(--act);border-radius:16px;padding:18px;font-size:1.05rem;font-weight:700;cursor:pointer;letter-spacing:-.01em}
+.scan svg{width:22px;height:22px}
+input[type=file]{display:none}
+#prev{display:none;width:100%;max-height:220px;object-fit:cover;border-radius:14px;margin-top:14px}
+#st{color:var(--mu);font-size:.92rem;margin:12px 0 0;min-height:1.3em;text-align:center}
+details{margin-top:6px}
+summary{cursor:pointer;color:var(--mu);font-size:.9rem;padding:6px 0}
+textarea{width:100%;min-height:100px;border:1px solid var(--bd);border-radius:12px;padding:10px;font:inherit;font-size:.92rem;background:var(--bg);color:var(--tx);margin:8px 0}
+.ghost{width:100%;border:1px solid var(--bd);background:transparent;color:var(--tx);border-radius:12px;padding:11px;font:inherit;font-weight:600;cursor:pointer}
+.ban{border-radius:18px;padding:18px;margin-bottom:12px;font-weight:700;font-size:1.1rem;letter-spacing:-.01em}
+.ban small{display:block;font-weight:500;font-size:.88rem;margin-top:3px;opacity:.9}
+.r{background:var(--rdb);color:var(--rd)}.y{background:var(--ylb);color:var(--yl)}.g{background:var(--gnb);color:var(--gn)}
+h3{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);margin:20px 2px 8px;font-weight:700}
+.row{display:flex;gap:12px;background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:13px 14px;margin-bottom:8px}
+.row i{flex:none;width:4px;border-radius:4px;background:currentColor}
+.row.r i{color:var(--rd)}.row.y i{color:var(--yl)}.row.g i{color:var(--gn)}
+.row b{display:block;font-size:.98rem}
+.row span{display:block;color:var(--mu);font-size:.88rem}
+.row em{font-style:normal;color:var(--tx);font-size:.9rem}
+#intro{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:calc(20px + env(safe-area-inset-top,0px)) 20px calc(20px + env(safe-area-inset-bottom,0px));overflow:auto}
+#intro[hidden]{display:none}
+.itt{font-size:1.35rem;font-weight:750;letter-spacing:-.02em;margin:0 0 14px;text-align:center}
+.stage{position:relative;width:100%;max-width:400px;height:400px}
+.lbl{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:16px;font-size:.95rem;line-height:1.7;box-shadow:var(--sh);animation:lb 7s infinite}
+.lbl b{display:block;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);margin-bottom:4px}
+.lbl p{margin:0}
+.scanl{position:absolute;left:0;right:0;top:0;height:3px;background:var(--ac);box-shadow:0 0 14px var(--ac);opacity:0;animation:sc 7s infinite}
+.h{border-radius:5px;padding:0 3px}
+.h1{animation:hl1 7s infinite}.h2,.h3{animation:hl2 7s infinite}
+.rs{position:absolute;left:0;right:0;bottom:0;opacity:0;animation:rsp 7s infinite}
+.rs .ban{padding:12px 14px;font-size:1rem;margin-bottom:8px}
+.rs .row{padding:9px 12px;margin-bottom:6px}
+.caps{position:relative;width:100%;max-width:400px;height:3.4em;margin:14px 0 10px;text-align:center}
+.cap{position:absolute;inset:0;opacity:0;font-size:.92rem;color:var(--mu)}
+.cap b{display:block;font-size:1.05rem;color:var(--tx)}
+.c1{animation:c1 7s infinite}.c2{animation:c2 7s infinite}.c3{animation:c3 7s infinite}
+.go1{width:100%;max-width:400px;border:0;background:var(--ac);color:var(--act);border-radius:16px;padding:16px;font:inherit;font-weight:700;font-size:1.02rem;cursor:pointer}
+.sk{background:none;border:0;color:var(--mu);font:inherit;padding:12px;cursor:pointer}
+.lnk{background:none;border:0;color:var(--ac);font:inherit;font-size:.9rem;font-weight:600;padding:6px 0 0;cursor:pointer}
+@keyframes lb{0%{opacity:0;transform:translateY(12px)}8%,58%{opacity:1;transform:none}66%,92%{opacity:1;transform:translateY(-6px) scale(.97)}98%,100%{opacity:0}}
+@keyframes sc{0%,8%{top:0;opacity:0}10%{opacity:1}38%{top:calc(100% - 3px);opacity:1}40%,100%{opacity:0}}
+@keyframes hl1{0%,38%{background:transparent;color:inherit}44%,92%{background:var(--rdb);color:var(--rd)}98%,100%{background:transparent;color:inherit}}
+@keyframes hl2{0%,40%{background:transparent;color:inherit}46%,92%{background:var(--ylb);color:var(--yl)}98%,100%{background:transparent;color:inherit}}
+@keyframes rsp{0%,56%{opacity:0;transform:translateY(30px)}64%,92%{opacity:1;transform:none}98%,100%{opacity:0}}
+@keyframes c1{0%{opacity:0}4%,36%{opacity:1}40%,100%{opacity:0}}
+@keyframes c2{0%,38%{opacity:0}44%,58%{opacity:1}62%,100%{opacity:0}}
+@keyframes c3{0%,60%{opacity:0}66%,94%{opacity:1}98%,100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){#intro *{animation:none!important}.scanl,.c1,.c2{display:none}.c3{opacity:1}.stage{height:auto}.rs{position:static;opacity:1;margin-top:12px}.h1{background:var(--rdb);color:var(--rd)}.h2,.h3{background:var(--ylb);color:var(--yl)}}
+.disc{font-size:.8rem;color:var(--mu);text-align:center;margin:20px 8px 0}
+</style>
+</head>
+<body>
+<div id="intro" hidden>
+<div class="itt" data-t="itt"></div>
+<div class="stage">
+<div class="lbl"><b data-t="lb"></b><p data-t="lp"></p><div class="scanl"></div></div>
+<div class="rs">
+<div class="ban y"><span data-t="ban2"></span><small data-t="det"></small></div>
+<div class="row r"><i></i><div><b data-t="m1"></b><em data-t="m1w"></em></div></div>
+<div class="row y"><i></i><div><b data-t="m2"></b><em data-t="m2w"></em></div></div>
+<div class="row y"><i></i><div><b data-t="m3"></b><em>E102</em></div></div>
+</div>
+</div>
+<div class="caps">
+<div class="cap c1"><b data-t="c1t"></b><span data-t="c1d"></span></div>
+<div class="cap c2"><b data-t="c2t"></b><span data-t="c2d"></span></div>
+<div class="cap c3"><b data-t="c3t"></b><span data-t="c3d"></span></div>
+</div>
+<button class="go1" id="i1" type="button" data-t="start"></button>
+<button class="sk" id="i2" type="button" data-t="skip"></button>
+</div>
+<main>
+<header>
+<div class="top"><h1>Etiket</h1><div class="lang"><button type="button" id="l0">TR</button><button type="button" id="l1">EN</button></div></div>
+<p class="sub" data-t="sub"></p>
+<button class="lnk" id="how" type="button" data-t="how"></button>
+</header>
+
+<section>
+<h2 data-t="hx"></h2>
+<div class="chips who" id="cp"></div>
+</section>
+
+<section>
+<h2 data-t="ha"></h2>
+<div class="chips" id="ca"></div>
+<div class="add"><input id="ia" maxlength="30" data-p="pa"><button id="ba" type="button" data-t="add"></button></div>
+</section>
+
+<section>
+<h2 data-t="hu"></h2>
+<div class="chips" id="cu"></div>
+<div class="add"><input id="iu" maxlength="30" data-p="pu"><button id="bu" type="button" data-t="add"></button></div>
+</section>
+
+<section>
+<label class="scan" for="f">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+<span data-t="scan"></span>
+</label>
+<input type="file" id="f" accept="image/*" capture="environment">
+<img id="prev" alt="">
+<p id="st"></p>
+<details>
+<summary data-t="sum"></summary>
+<textarea id="tx" data-p="ph"></textarea>
+<button class="ghost" id="go" type="button" data-t="chk"></button>
+</details>
+</section>
+
+<div id="out"></div>
+<p class="disc" data-t="disc"></p>
+</main>
+<script>
+const I={
+itt:["Etiket nasıl çalışır?","How Etiket works"],
+lb:["İçindekiler","Ingredients"],
+lp:["Buğday unu, <span class=\"h h1\">şeker</span>, bitkisel yağ (<span class=\"h h2\">hidrojenlenmiş</span>), süt tozu, <span class=\"h h3\">aroma verici</span>, renklendirici (<span class=\"h h2\">E102</span>), kabartıcı, tuz.","Wheat flour, <span class=\"h h1\">sugar</span>, vegetable oil (<span class=\"h h2\">hydrogenated</span>), milk powder, <span class=\"h h3\">flavouring</span>, colour (<span class=\"h h2\">E102</span>), raising agent, salt."],
+ban2:["Dikkat edilebilecek maddeler var","A few things worth a look"],
+det:["Ayrıntılar aşağıda.","Details below."],
+m1:["Şeker: var","Sugar: found"],m1w:["şeker","sugar"],
+m2:["Hidrojenlenmiş yağ","Hydrogenated fat"],m2w:["hidrojenlenmiş","hydrogenated"],
+m3:["Yapay renklendirici","Artificial colour"],
+c1t:["1. Etiketi tara","1. Scan the label"],c1d:["İçindekiler kısmının fotoğrafını çek.","Take a photo of the ingredients."],
+c2t:["2. Maddeleri bulur","2. It spots the items"],c2d:["Katkı maddeleri ve alerjenler işaretlenir.","Additives and allergens get highlighted."],
+c3t:["3. Sonucu gör","3. See the result"],c3d:["Sana göre dikkat etmen gerekenler listelenir.","You get what matters for you."],
+start:["Başla","Get started"],skip:["Atla","Skip"],
+sub:["İçindekiler kısmını çek, dikkat etmen gerekenleri hemen gör.","Photograph the ingredients and instantly see what to watch out for."],
+how:["Nasıl çalışır?","How it works"],
+hx:["Ekstra dikkat","Extra care"],ha:["Alerjenler","Allergens"],hu:["İstenmeyen özellikler","Things to avoid"],
+pa:["Başka bir alerjen ekle","Add another allergen"],pu:["Kaçındığın başka bir şey ekle","Add something else to avoid"],
+add:["Ekle","Add"],scan:["Etiketi tara","Scan label"],
+sum:["Okunan yazıyı gör ya da kendin yaz","See or type the text yourself"],
+ph:["İçindekiler: buğday unu, şeker, süt tozu...","Ingredients: wheat flour, sugar, milk powder..."],
+chk:["Kontrol et","Check"],
+disc:["Bu araç yardımcıdır, tıbbi tavsiye değildir. Okuma hatası olabilir; ciddi alerjilerde ambalajı mutlaka kendiniz de kontrol edin.","This tool is an aid, not medical advice. Reading errors can happen; with serious allergies always check the package yourself."]
+};
+const D={
+sut:{n:["Süt / laktoz","Milk / lactose"],w:["süt","laktoz","peynir","kazein","krema","tereyağ","yoğurt","kefir","whey","laktalbumin","laktoglobulin","milk","lactose","cheese","casein","cream","yog(?:h)?urt","buttermilk","(?<!cocoa |shea |peanut |nut )butter"]},
+gluten:{n:["Glüten","Gluten"],w:["buğday","arpa","çavdar","yulaf","malt(?!odek|odex)","irmik","gluten","glüten","bulgur","kuskus","tritikale","kamut","wheat","barley","rye","oat","semolina","couscous","spelt","triticale","seitan"]},
+yumurta:{n:["Yumurta","Egg"],w:["yumurta","albümin","lizozim","egg","albumin","lysozyme"]},
+yerfistik:{n:["Yer fıstığı","Peanut"],w:["yer fıstı","fıstık ezmesi","fıstık yağı","peanut","groundnut","arachis"]},
+kuru:{n:["Kuruyemiş","Tree nuts"],w:["fındık","badem","ceviz","kaju","antep fıstı","pekan","macadamia","kuruyemiş","fıstık","hazelnut","almond","walnut","cashew","pistachio","pecan","brazil nut","tree nut"]},
+seker:{n:["Şeker","Sugar"],w:["şeker","glikoz","glukoz","fruktoz","dekstroz","sakkaroz","maltodekstrin","şurup","şurub","sugar","glucose","fructose","dextrose","sucrose","maltodextrin","syrup","molasses"]},
+tatlandirici:{n:["Tatlandırıcı","Sweetener"],w:["tatlandırıcı","aspartam","asesülfam","sakkarin","siklamat","sükraloz","steviol","ksilitol","sorbitol","maltitol","eritritol","fenilalanin","e9(?:5\\d|6[5-8])(?!\\d)","e42[01](?!\\d)","sweetener","acesulfame","saccharin","cyclamate","sucralose","stevia","xylitol","erythritol","phenylalanine"]},
+palm:{n:["Palm yağı","Palm oil"],w:["palm"]},
+jelatin:{n:["Jelatin / karmin","Gelatine / carmine"],w:["jelatin","karmin","e441","e120","gelatin","carmine","cochineal"],r:["Hayvansal kaynaklıdır; hangi hayvandan geldiği etikette yazmaz.","Animal-derived; the label does not say which animal."]},
+alkol:{n:["Alkol","Alcohol"],w:["alkol","etanol","şarap","likör","viski","konyak","alcohol","ethanol","wine","liqueur","whisk(?:e)?y","brandy","beer"]},
+domuz:{n:["Domuz ürünü","Pork"],w:["domuz","pork","lard","bacon"]},
+boya:{n:["Yapay renklendirici","Artificial colour"],w:["tartrazin","kinolin sarısı","gün batımı sarısı","azorubin","karmoizin","ponso","allura","e1(?:02|04|10|22|24|29)(?!\\d)","quinoline","sunset yellow","carmoisine","ponceau"],r:["Bazı çalışmalarda çocuklarda dikkat ve aktiviteyle ilişkilendirildi; duyarlı kişilerde alerjik tepki yapabilir.","Linked in some studies to attention and activity in children; may trigger reactions in sensitive people."]},
+benzoat:{n:["Benzoat (koruyucu)","Benzoate (preservative)"],w:["benzoat","benzoik","benzoic","e21[0-3](?!\\d)"],r:["Bazı çalışmalarda çocuklarda aşırı hareketlilikle ilişkilendirildi; duyarlı kişilerde tepki yapabilir.","Linked in some studies to hyperactivity in children; may trigger reactions in sensitive people."]},
+glutamat:{n:["Glutamat (lezzet artırıcı)","Glutamate (flavour enhancer)"],w:["glutamat","lezzet artırıcı","aroma artırıcı","e62[0-5](?!\\d)","flavou?r enhancer"],r:["Duyarlı kişilerde baş ağrısı ve çarpıntı yapabilir; sodyum da içerir.","May cause headache and palpitations in sensitive people; also contains sodium."]},
+nitrit:{n:["Nitrit / nitrat","Nitrite / nitrate"],w:["nitrit","nitrat","e249","e25[0-2](?!\\d)"],r:["İşlenmiş etlerde kullanılır; işlenmiş et tüketimi DSÖ’de kanserle ilişkili sınıfta, sık tüketimden kaçınılması önerilir.","Used in processed meats; processed meat is classed by the WHO as carcinogenic, so frequent consumption is discouraged."]},
+kafein:{n:["Kafein","Caffeine"],w:["kafein","guarana","kola(?![a-zçğıöşü])","kahve","caffeine","coffee"],r:["Uyku, çarpıntı ve tansiyonu etkileyebilir; çocuk ve hamilelikte sınırlanması önerilir.","Can affect sleep, heart rate and blood pressure; limit for children and during pregnancy."]},
+trans:{n:["Hidrojenlenmiş yağ","Hydrogenated fat"],w:["hidrojenize","hidrojene","hidrojenlenmiş","hydrogenat","hydrogenis","hydrogeniz"],r:["Trans yağ kaynağı olabilir; kalp-damar hastalığı riskiyle ilişkilendirilir.","May be a source of trans fat, linked to cardiovascular disease risk."]},
+bal:{n:["Bal / arı ürünü","Honey / bee product"],w:["bal(ı)?(?![a-zçğıöşü])","arı sütü","polen","propolis","honey","royal jelly","pollen"],r:["1 yaş altı bebeklere bal verilmesi önerilmez.","Honey is not recommended for babies under 1 year."]},
+kinin:{n:["Kinin","Quinine"],w:["kinin","quinine"],r:["Hamilelikte kullanımı sınırlanması önerilen bir maddedir.","Intake is advised to be limited during pregnancy."]},
+fruktoz:{n:["Fruktozlu şurup","Fructose syrup"],w:["fruktoz şurub","glikoz-fruktoz","glikoz fruktoz","yüksek fruktozlu","mısır şurub","high fructose","glucose-fructose","glucose fructose","corn syrup","fructose syrup"],r:["Yüksek tüketimde kilo artışı, karaciğer yağlanması ve kan şekeri sorunlarıyla ilişkilendirilir.","High intake is linked to weight gain, fatty liver and blood sugar problems."]},
+aspartam:{n:["Aspartam","Aspartame"],w:["aspartam","e951(?!\\d)"],r:["IARC 2023’te “olası kanserojen” (2B) sınıfına aldı, günlük kabul edilebilir miktar ise değişmedi. Fenilketonürililer kaçınmalı.","IARC classed it as “possibly carcinogenic” (2B) in 2023 while the acceptable daily intake was unchanged. People with phenylketonuria must avoid it."]},
+bha:{n:["BHA (E320)","BHA (E320)"],w:["bha","e320(?!\\d)","bütil hidroksianisol","butylated hydroxyanisole"],r:["IARC tarafından “olası kanserojen” (2B) sınıfında.","Classed by IARC as “possibly carcinogenic” (2B)."]},
+bromat:{n:["Potasyum bromat","Potassium bromate"],w:["bromat","e924"],r:["IARC’a göre “olası kanserojen” (2B); birçok ülkede yasak.","IARC: “possibly carcinogenic” (2B); banned in many countries."]},
+e171:{n:["Titanyum dioksit (E171)","Titanium dioxide (E171)"],w:["titanyum dioksit","titanium dioxide","e171(?!\\d)"],r:["AB’de gıda katkısı olarak 2022’den beri yasak.","Banned as a food additive in the EU since 2022."]},
+sulfit:{n:["Sülfit","Sulphite"],w:["sülfit","sulfit","sülfür dioksit","e22[0-8](?!\\d)","sulphite","sulphur dioxide","sulfur dioxide"],r:["Astımlılarda ve duyarlı kişilerde nefes darlığı gibi tepkilere yol açabilir.","Can trigger breathing problems in people with asthma or sensitivity."]},
+gliserin:{n:["Gliserin (E422)","Glycerol (E422)"],w:["gliserin","gliserol","e422(?!\\d)","glycerol","glycerin"],r:["Bitkisel ya da hayvansal kaynaklı olabilir; etikette kaynağı yazmaz.","Can be plant or animal derived; the label does not say."]},
+emulgator:{n:["Mono/digliseritler (E471)","Mono- and diglycerides (E471)"],w:["e47[0-9](?!\\d)","mono ve digliserit","mono-? and diglyceride"],r:["Bitkisel ya da hayvansal kaynaklı olabilir; etikette kaynağı yazmaz.","Can be plant or animal derived; the label does not say."]},
+sistein:{n:["L-sistein (E920)","L-cysteine (E920)"],w:["sistein","e920(?!\\d)","cysteine"],r:["Bazı üretimlerde hayvansal kaynaktan elde edilebilir; etikette kaynağı yazmaz.","In some production it comes from animal sources; the label does not say."]},
+peynirmayasi:{n:["Peynir mayası","Rennet"],w:["peynir mayası","rennet"],r:["Hayvansal ya da mikrobiyal kaynaklı olabilir.","Can be animal or microbial."]},
+aroma:{n:["Aroma verici","Flavouring"],w:["aroma(?!\\s*artırıcı)","flavou?r(?!\\s*enhancer)"],r:["Çözücü olarak alkol içerebilir; etikette belirtilmeyebilir.","May use alcohol as a solvent, which is not always declared."]}
+};
+const LA=["sut","yumurta","gluten","yerfistik","kuru"],LU=["seker","tatlandirici","palm","jelatin","alkol","domuz"];
+const P={helal:{n:["Helal hassasiyeti","Halal sensitivity"],k:["domuz","alkol","jelatin","gliserin","emulgator","sistein","peynirmayasi","aroma"]},cocuk:{n:["Çocuk","Child"],k:["boya","benzoat","glutamat","nitrit","kafein","trans","bal"]},hamile:{n:["Hamilelik","Pregnancy"],k:["alkol","kafein","kinin","nitrit"]},yasli:{n:["Yaşlı","Elderly"],k:["glutamat","nitrit","trans","fruktoz"]}};
+const GEN=["trans","nitrit","aspartam","bha","bromat","fruktoz","boya","e171","sulfit"];
+const CLEAN=/glütensiz|glutensiz|laktozsuz|şekersiz|şeker ilavesiz|ilave şeker içermez|süt içermez|yumurtasız|gluten[- ]free|lactose[- ]free|sugar[- ]free|dairy[- ]free|egg[- ]free|no added sugar/g;
+const L0="(?<![a-zçğıöşüâîû])",MAY=/içerebilir|eser|tesiste|bulunabilir|çapraz|may contain|traces|manufactured|produced in|facility/;
+const $=id=>document.getElementById(id);
+const esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+let S={a:[],u:[],p:[],ca:[],cu:[],lang:/^tr/i.test(navigator.language||"")?0:1};
+try{Object.assign(S,JSON.parse(localStorage.getItem("v2")||"{}"))}catch(e){}
+let G=S.lang===1?1:0;
+const tt=(a,b)=>G?b:a;
+const save=()=>{try{localStorage.setItem("v2",JSON.stringify(S))}catch(e){}};
+function chip(t,on,fn,x){const b=document.createElement("button");b.type="button";b.className="chip";b.setAttribute("aria-pressed",on);b.textContent=x?t+"  ×":t;b.onclick=fn;return b}
+function draw(){
+const tog=(a,k)=>{const i=S[a].indexOf(k);i<0?S[a].push(k):S[a].splice(i,1);save();draw()};
+const del=(a,w)=>{S[a]=S[a].filter(x=>x!==w);save();draw()};
+for(const id of["ca","cu","cp"])$(id).textContent="";
+for(const k of LA)$("ca").appendChild(chip(D[k].n[G],S.a.includes(k),()=>tog("a",k)));
+for(const w of S.ca)$("ca").appendChild(chip(w,true,()=>del("ca",w),1));
+for(const k of LU)$("cu").appendChild(chip(D[k].n[G],S.u.includes(k),()=>tog("u",k)));
+for(const w of S.cu)$("cu").appendChild(chip(w,true,()=>del("cu",w),1));
+for(const k in P)$("cp").appendChild(chip(P[k].n[G],S.p.includes(k),()=>tog("p",k)))}
+function lang(){
+document.documentElement.lang=G?"en":"tr";
+document.querySelectorAll("[data-t]").forEach(e=>{e.innerHTML=I[e.dataset.t][G]});
+document.querySelectorAll("[data-p]").forEach(e=>{e.placeholder=I[e.dataset.p][G]});
+$("prev").alt=tt("Taranan etiket","Scanned label");
+$("l0").setAttribute("aria-pressed",!G);$("l1").setAttribute("aria-pressed",!!G);
+draw()}
+for(const g of[0,1])$("l"+g).onclick=()=>{G=g;S.lang=g;save();$("out").textContent="";lang()};
+lang();
+function add(a,i){const v=$(i).value.trim().toLocaleLowerCase(G?"en":"tr");if(v.length>1&&!S[a].includes(v)){S[a].push(v);save()}$(i).value="";draw()}
+$("ba").onclick=()=>add("ca","ia");$("bu").onclick=()=>add("cu","iu");
+$("ia").onkeydown=e=>{if(e.key==="Enter")add("ca","ia")};$("iu").onkeydown=e=>{if(e.key==="Enter")add("cu","iu")};
+function find(ws,segs){const re=new RegExp(L0+"("+ws.join("|")+")[a-zçğıöşü]*","g"),r={c:new Set,m:new Set};for(const s of segs){const may=MAY.test(s);for(const m of s.matchAll(re))r[may?"m":"c"].add(m[0])}return r}
+const up=x=>/^e\d/.test(x)?x.toUpperCase():x;
+function row(cls,title,words,sub){const d=document.createElement("div");d.className="row "+cls;const i=document.createElement("i"),c=document.createElement("div"),b=document.createElement("b");b.textContent=title;c.appendChild(b);
+if(words){const e=document.createElement("em");e.textContent=words;c.appendChild(e)}
+if(sub){const s=document.createElement("span");s.textContent=sub;c.appendChild(s)}
+d.appendChild(i);d.appendChild(c);return d}
+function sec(o,t){const h=document.createElement("h3");h.textContent=t;o.appendChild(h)}
+const fmt=f=>[...f.c].map(up).concat([...f.m].map(x=>up(x)+" "+tt("(eser miktar)","(may contain)"))).join(", ");
+function analyze(){
+const raw=$("tx").value.trim(),o=$("out");o.textContent="";
+if(!raw){$("st").textContent=tt("Önce etiketi tara ya da yazıyı yaz.","Scan a label or type the text first.");return}
+const norm=s=>s.replace(CLEAN," ").replace(/(?<![a-zçğıöşü0-9])e[\s-]?(\d{3}[a-z]?)(?!\d)/g,"e$1").split(/[.\n;]+/);
+const t=raw.toLocaleLowerCase("tr").replace(CLEAN," "),segs=[...norm(raw.toLocaleLowerCase("tr")),...norm(raw.toLocaleLowerCase("en"))];
+const mine=[],who=[],gen=[],shown=new Set(),done=new Set();let red=false,amber=false;
+for(const k of[...S.a,...S.u]){done.add(k);mine.push([D[k].n[G],find(D[k].w,segs)])}
+for(const w of[...S.ca,...S.cu])mine.push([w,find([esc(w)],segs)]);
+for(const p of S.p)for(const k of P[p].k){if(done.has(k))continue;done.add(k);const f=find(D[k].w,segs);if(f.c.size||f.m.size)who.push([D[k].n[G],f,D[k].r&&D[k].r[G],P[p].n[G]])}
+for(const k of GEN){if(done.has(k))continue;const f=find(D[k].w,segs);if(f.c.size||f.m.size)gen.push([D[k].n[G],f,D[k].r[G]])}
+for(const[,f]of mine){if(f.c.size){red=true}else if(f.m.size)amber=true;f.c.forEach(x=>shown.add(x));f.m.forEach(x=>shown.add(x))}
+for(const[,f]of who){f.c.size?red=true:amber=true;f.c.forEach(x=>shown.add(x))}
+const gen2=gen.filter(([,f])=>[...f.c].some(x=>!shown.has(x)));
+if(gen2.length)amber=true;
+const ban=document.createElement("div");ban.className="ban "+(red?"r":amber?"y":"g");
+ban.textContent=red?tt("Dikkat etmen gereken madde var","Something to watch out for was found"):amber?tt("Dikkat edilebilecek maddeler var","A few things worth a look"):tt("Aradığımız maddelerden bulunamadı","None of the checked items were found");
+const sm=document.createElement("small");sm.textContent=red||amber?tt("Ayrıntılar aşağıda.","Details below."):tt("Yine de ambalajı kendin de kontrol et.","Still check the package yourself.");ban.appendChild(sm);o.appendChild(ban);
+if(mine.length){sec(o,tt("Seçimlerin","Your choices"));for(const[n,f]of mine)o.appendChild(f.c.size?row("r",n+tt(": var",": found"),fmt(f)):f.m.size?row("y",n+tt(": eser miktar uyarısı",": may-contain warning"),fmt(f)):row("g",n+tt(": bulunamadı",": not found")))}
+if(who.length){sec(o,tt("Seçtiğin kişi için","For your selection"));for(const[n,f,r,w]of who)o.appendChild(row(f.c.size?"r":"y",n+" · "+w,fmt(f),r))}
+if(S.p.includes("helal")){sec(o,tt("Helal sertifikası","Halal certificate"));o.appendChild(/helal|halal/.test(t)?row("g",tt("Etikette “helal” ibaresi görünüyor","A “halal” mark appears on the label"),null,tt("Bu yalnızca yazının var olduğunu gösterir. Sertifikayı veren kuruluşun, Helal Akreditasyon Kurumu tarafından akredite edildiğini kontrol et.","This only shows the wording exists. Check that the certifying body is accredited by a recognised halal accreditation authority.")):row("y",tt("Etikette helal ibaresi okunamadı","No halal mark could be read"),null,tt("Logo ambalajın başka yerinde olabilir; o yüzü de tara. Yoksa üreticiye sor.","The logo may be on another side of the pack; scan that too, or ask the manufacturer.")))}
+if(gen2.length){sec(o,tt("Ayrıca dikkat","Also worth noting"));for(const[n,f,r]of gen2)o.appendChild(row("y",n,fmt(f),r))}
+o.scrollIntoView({behavior:"smooth",block:"start"})}
+$("go").onclick=analyze;
+async function shrink(f){const b=await createImageBitmap(f),r=Math.min(1,1800/Math.max(b.width,b.height)),c=document.createElement("canvas");c.width=Math.round(b.width*r);c.height=Math.round(b.height*r);c.getContext("2d").drawImage(b,0,0,c.width,c.height);return new Promise(o=>c.toBlob(o,"image/jpeg",.9))}
+function loadTess(){return new Promise((ok,no)=>{if(window.Tesseract)return ok();const s=document.createElement("script");s.src="https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js";s.onload=ok;s.onerror=()=>no(new Error("x"));document.head.appendChild(s)})}
+async function tess(b){await loadTess();const c=G?"eng":"tur",w=await Tesseract.createWorker(c,1,{langPath:"https://cdn.jsdelivr.net/npm/@tesseract.js-data/"+c+"@1.0.0/4.0.0_best_int"});
+try{const r=await Promise.race([w.recognize(b),new Promise((_,no)=>setTimeout(()=>no(new Error("t")),60000))]);return r.data.text}finally{try{await w.terminate()}catch(e){}}}
+async function ocr(b){
+try{const s=await claude.use("sample");if(s&&(await s.limits()).images){
+const r=await s("This is a food product label. Write only the ingredients and allergen text exactly as seen, in its original language. No explanations.",{images:[b],cache:false});
+if(r&&r.text&&r.text.trim().length>10)return r.text}}catch(e){}
+return tess(b)}
+$("f").onchange=async e=>{const f=e.target.files[0];if(!f)return;const st=$("st");
+st.textContent=tt("Fotoğraf hazırlanıyor…","Preparing photo…");
+try{const b=await shrink(f),p=$("prev");p.src=URL.createObjectURL(b);p.style.display="block";
+st.textContent=tt("Yazı okunuyor…","Reading text…");
+const t=await ocr(b);$("tx").value=t.trim();st.textContent="";analyze()}
+catch(err){st.textContent=tt("Yazı otomatik okunamadı. Yazıyı “okunan yazı” bölümüne girip “Kontrol et”e basabilirsin.","Couldn’t read the text automatically. Type it in the text section and press “Check”.");document.querySelector("details").open=true}
+e.target.value=""};
+(function(){const i=$("intro");let seen=false;try{seen=localStorage.getItem("intro")==="1"}catch(e){}
+const close=()=>{i.hidden=true;try{localStorage.setItem("intro","1")}catch(e){}};
+if(!seen)i.hidden=false;$("i1").onclick=close;$("i2").onclick=close;$("how").onclick=()=>{i.hidden=false}})();
+</script>
+</body>
+</html>
